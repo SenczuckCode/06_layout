@@ -12,6 +12,29 @@ body {
 .flex {
     display: flex;
 }
+.grid{
+    display: grid;
+}
+
+
+
+
+
+.Bloco_2_vertical{
+ width: 60px;
+ height: 200px;
+ background-color: yellow;
+ padding: 20px;
+ margin: 20px;
+}
+
+.Bloco_3_vertical{
+ width: 60px;
+ height: 340px;
+ background-color: yellow;
+ padding: 20px;
+ margin: 20px;
+}
 
 .Bloco_pequeno{
     width: 60px;
