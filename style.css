@@ -11,6 +11,7 @@ body {
 
 .flex {
     display: flex;
+    flex-wrap: wrap;
 }
 .grid{
     display: grid;
@@ -36,6 +37,13 @@ body {
  margin: 20px;
 }
 
+.bloco_2x2{
+     width: 200px;
+    height: 200px;
+    background-color: yellow;
+    padding: 20px;
+    margin: 20px;
+}
 .Bloco_pequeno{
     width: 60px;
     height: 60px;
