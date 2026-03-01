@@ -17,11 +17,22 @@ body {
 .grid{
     display: grid;
 }
+.flex_sem_centralizar{
+    display: flex;
+}
 
 
 
+.Bloco_pequeno_1{
+    align-items: baseline;
+    width: 60px;
+    height: 60px;
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    margin: 20px;
 
 
+}
 .Bloco_2_vertical{
  width: 60px;
  height: 200px;
