@@ -12,6 +12,7 @@ body {
 .flex {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
 }
 .grid{
     display: grid;
@@ -64,7 +65,7 @@ body {
     height: 60px;
     background-color: yellow;
     padding: 20px;
-    margin: 20px;
+    margin: 20px; margin-top: 0px;
 }
 
 
